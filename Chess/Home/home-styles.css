@@ -1,0 +1,11 @@
+@charset "utf-8";
+html {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+body > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
